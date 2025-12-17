@@ -1,0 +1,2 @@
+This project is a Password Generator developed using Python. The program allows the user to enter the desired length of the password and then generates a strong, random password. It uses Python’s random and string modules to combine uppercase letters, lowercase letters, digits, and special characters. This project demonstrates the use of loops, user input, and built-in Python libraries. Output screenshots are included to show the working of the program.
+![paasword](https://github.com/user-attachments/assets/2d5c2204-f07e-42a4-ad79-4b815ef08d29)
